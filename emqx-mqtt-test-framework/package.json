@@ -1,0 +1,39 @@
+{
+  "name": "emqx-mqtt-test-framework",
+  "version": "1.0.0",
+  "description": "Comprehensive MQTT v3.1.1 Test Framework for EMQX Broker",
+  "main": "index.js",
+  "scripts": {
+    "test": "node runners/run-v311-tests.js",
+    "test:v311": "node runners/run-v311-tests.js",
+    "test:inflight": "node runners/run-inflight-tests.js",
+    "test:all": "npm run test:v311 && npm run test:inflight",
+    "test:connection": "node runners/run-v311-tests.js --suite connection",
+    "test:qos": "node runners/run-v311-tests.js --suite qos",
+    "test:retained": "node runners/run-v311-tests.js --suite retained",
+    "test:will": "node runners/run-v311-tests.js --suite will",
+    "test:session": "node runners/run-v311-tests.js --suite session",
+    "test:wildcards": "node runners/run-v311-tests.js --suite wildcards",
+    "test:keepalive": "node runners/run-v311-tests.js --suite keepalive",
+    "test:errors": "node runners/run-v311-tests.js --suite errors"
+  },
+  "keywords": [
+    "mqtt",
+    "emqx",
+    "testing",
+    "mqtt-3.1.1",
+    "broker",
+    "integration-tests"
+  ],
+  "author": "EMQX Test Team",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "mqtt": "^5.3.5",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
